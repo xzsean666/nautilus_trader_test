@@ -1,0 +1,4 @@
+{"type": "FundingRateUpdate", "instrument_id": "ETH-USDT-SWAP.OKX", "rate": "0.0000519948716186", "ts_event": 1770952563481000000, "ts_init": 1770952579261871843, "next_funding_ns": 1770969600000000000}
+{"type": "FundingRateUpdate", "instrument_id": "ETH-USDT-SWAP.OKX", "rate": "0.0000486724419632", "ts_event": 1770953425413000000, "ts_init": 1770953446325162662, "next_funding_ns": 1770969600000000000}
+{"type": "FundingRateUpdate", "instrument_id": "ETH-USDT-SWAP.OKX", "rate": "0.0000483532674704", "ts_event": 1770953472443000000, "ts_init": 1770953472584241345, "next_funding_ns": 1770969600000000000}
+{"type": "FundingRateUpdate", "instrument_id": "ETH-USDT-SWAP.OKX", "rate": "0.0000476306538221", "ts_event": 1770953542406000000, "ts_init": 1770953542551059351, "next_funding_ns": 1770969600000000000}

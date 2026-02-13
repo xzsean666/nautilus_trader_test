@@ -1,0 +1,4 @@
+{"type": "FundingRateUpdate", "instrument_id": "BTC-USDT-SWAP.OKX", "rate": "0.0000543794166803", "ts_event": 1770952563457000000, "ts_init": 1770952579261833776, "next_funding_ns": 1770969600000000000}
+{"type": "FundingRateUpdate", "instrument_id": "BTC-USDT-SWAP.OKX", "rate": "0.0000539249198002", "ts_event": 1770953425388000000, "ts_init": 1770953446325106471, "next_funding_ns": 1770969600000000000}
+{"type": "FundingRateUpdate", "instrument_id": "BTC-USDT-SWAP.OKX", "rate": "0.0000543934339453", "ts_event": 1770953472419000000, "ts_init": 1770953472551401657, "next_funding_ns": 1770969600000000000}
+{"type": "FundingRateUpdate", "instrument_id": "BTC-USDT-SWAP.OKX", "rate": "0.0000538895568324", "ts_event": 1770953542382000000, "ts_init": 1770953542522211721, "next_funding_ns": 1770969600000000000}
